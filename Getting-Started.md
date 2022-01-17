@@ -37,6 +37,18 @@ The mentsus and head is very easy to understand. But what does "indicating" mean
 
 But this is all useless...
 
+# Shanten Calculation
+Shanten means the number of tiles needed to reach tenpai. You can use 
+```java
+ShantenCalculator.getNormalShanten(hand.toCountArray())
+```
+to get the current shanten of the hand. This method requires a 3n+1 or 3n+2 format hand.
+
+To get the shanten with 7-pairs or 13-orphans or with any other custom yakus, you can use
+```java
+ShantenCalculator.getShanten(hand.toCountArray(),ruleset) //probably you want ruleset=new DefaultRuleset()
+```
+
 # Score Calculation
 Consider the following case: 
 
