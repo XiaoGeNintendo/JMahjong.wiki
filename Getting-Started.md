@@ -49,6 +49,29 @@ To get the shanten with 7-pairs or 13-orphans or with any other custom yakus, yo
 ShantenCalculator.getShanten(hand.toCountArray(),ruleset) //probably you want ruleset=new DefaultRuleset()
 ```
 
+# Giving Suggestion (牌理)
+Giving suggestion feature imitates the one from [Tenhou](https://tenhou.net/2/).
+
+You can use
+```java
+var x = ShantenCalculator.suggest(hand.toCountArray(), new DefaultRuleset());
+```
+to find suggestions and then print them out like
+```java
+for(Suggestion y:x){
+    if(y.throwID==-1) {
+        System.out.print("Waiting for " + y.efficiency + " tiles - ");
+    }else{
+        System.out.print("Discard" + Tiles.from(y.throwID).utf + " and wait for " + y.efficiency + " tiles - ");
+    }
+
+    for (int z : y.waitID) {
+        System.out.print(Tiles.from(z).utf);
+    }
+    System.out.println();
+}
+```
+
 # Score Calculation
 Consider the following case: 
 
