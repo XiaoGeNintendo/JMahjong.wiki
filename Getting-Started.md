@@ -1,4 +1,4 @@
-This will be a simple tutorial on JMahjong.
+This will be a simple tutorial on JMahjong. This tutorial is adopted for the latest Github Package version.
 
 # Creating Your Hand
 A hand is a set of tiles you have, well, in your hands. The tile count is usually 3n+1 or 3n+2 (n is an integer).
@@ -65,8 +65,8 @@ int[] doraIDs = new int[]{Tiles.East.ordinal()};
 
 Then you can create an `AgariInfo` indicating the environment:
 ```java
-AgariInfo info = new AgariInfo(AgariInfo.AgariType.Tsumo, AgariInfo.TileSource.Ron, Wind.East, Wind.East, doraIDs);
-// method signature: AgariInfo(AgariType agariType, TileSource source, Wind prevalentWind, Wind seatWind, int[] doras)
+AgariInfo info = new AgariInfo(AgariInfo.TileSource.Ron, Wind.East, Wind.East, doraIDs);
+// method signature: AgariInfo(TileSource source, Wind prevalentWind, Wind seatWind, int[] doras)
 ```
 
 Use the default ruleset to describe your hand:
