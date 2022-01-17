@@ -71,3 +71,10 @@ Ron wrapper contains the following information:
 - `ankan` All ankans
 
 - `fuuro` All fuuros
+
+## Registering Yaku
+Finally you need to register the Yaku to a ruleset by calling
+
+```java
+ruleset.registerYaku(new MyYaku());
+```
