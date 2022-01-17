@@ -1,4 +1,4 @@
-This will be a simple tutorial on JMahjong. This tutorial is adopted for the latest Github Package version.
+This will be a simple tutorial on JMahjong. This tutorial is adapted for the latest Github Package version.
 
 # Creating Your Hand
 A hand is a set of tiles you have, well, in your hands. The tile count is usually 3n+1 or 3n+2 (n is an integer).
