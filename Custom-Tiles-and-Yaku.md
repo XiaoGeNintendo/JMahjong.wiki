@@ -72,6 +72,65 @@ Ron wrapper contains the following information:
 
 - `fuuro` All fuuros
 
+## Ignoring other yakus
+When we have 清一色 and 混一色 all together, we don't consider 混一色. You can specify which yakus to ignore when your yaku is present!
+
+To do this implement the `ignore` function returning all the Yaku IDs:
+
+```java
+//From Chinroutou
+@Override
+public String[] ignore() {
+    return new String[]{"hqdyj","cqdyj","hlt"};
+}
+```
+
+The ID for default yakus are their **Chinese name shortened**. Here's the full list:
+```
+ybk 一盃口
+hys 混一色
+wlz W立直
+dh 地和
+qdz 七対子
+lys 緑一色
+dsx 大四喜
+qys 清一色
+dsy 大三元
+yf 一発
+lz 立直
+bp ドラ
+zys 字一色
+qg 搶槓
+lskh 嶺上開花
+yp 役牌
+xsx 小四喜
+3ak 三暗刻
+4ak 四暗刻
+xsy 小三元
+cqdyj 纯全帯幺九
+sstk 三色同刻
+4akdq 四暗刻単騎
+hqdyj 混全帯幺九
+czjlbd 純正九蓮宝燈
+hdlyu 河底撈魚
+mqzm 門前清自摸和
+gsws13 国士無双１３面待ち
+3gz 三槓子
+4gz 四槓子
+ssts 三色同順
+ddh 対々
+ebk 二盃口
+hlt 混老頭
+yqtg 一気通貫
+dyj 断幺九
+th 天和
+jlbd 九連宝燈
+hbp 赤ドラ
+ph 平和
+qlt 清老頭
+gsws 国士無双
+hdly 海底撈月
+```
 ## Registering Yaku
 Finally you need to register the Yaku to a ruleset by calling
 
