@@ -140,3 +140,9 @@ Score：96000
 三暗刻 2Han
 ドラ 2Han
 ```
+
+## Using Aotenjou
+Simply add this immediately after the creation of the object:
+```
+defaultRuleset.isAotenjou=true;
+```
