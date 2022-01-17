@@ -66,7 +66,6 @@ int[] doraIDs = new int[]{Tiles.East.ordinal()};
 Then you can create an `AgariInfo` indicating the environment:
 ```java
 AgariInfo info = new AgariInfo(AgariInfo.AgariType.Tsumo, AgariInfo.TileSource.Ron, Wind.East, Wind.East, doraIDs);
-info.
 // method signature: AgariInfo(AgariType agariType, TileSource source, Wind prevalentWind, Wind seatWind, int[] doras)
 ```
 
