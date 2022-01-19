@@ -72,6 +72,17 @@ for(Suggestion y:x){
 }
 ```
 
+# Validation
+You can validate your hand by:
+```java
+HandValidator.validate(hand,ignoreMinor);
+```
+or
+```java
+HandValidator.validate(hand,lastTile,ankan,fuuro,ignoreMinor);
+```
+
+For more detail, please take a look at `ValidatorResult` enum.
 # Score Calculation
 Consider the following case: 
 
