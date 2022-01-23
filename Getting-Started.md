@@ -157,3 +157,25 @@ Simply add this immediately after the creation of the object:
 ```
 defaultRuleset.isAotenjou=true;
 ```
+
+## Avoid Unronable Scenario Become Ronable
+Take a look at the following example:
+
+```
+3333666699991s TSUMO 5s
+```
+
+You called `describe` and was shocked to find out that:
+
+```
+7翻25符
+得点：76800
+門前清自摸和 1翻
+清一色 6翻
+```
+!!!!!!!!!!!!!!!!!!!!
+
+Suddenly an unronable hand becomes more powerful than 90% of what you have roned.
+
+Please notice that the `describe` function is designed to be called with a ron-able hand. **So it is strictly recommended to call `Shanten.getShanten()`(not `Shanten.getNormalShanten()`!) first**
+
