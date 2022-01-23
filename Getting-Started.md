@@ -158,7 +158,7 @@ Simply add this immediately after the creation of the object:
 defaultRuleset.isAotenjou=true;
 ```
 
-## Avoid Unronable Scenario Become Ronable
+## Avoid Making Unronable Scenario Ronable
 Take a look at the following example:
 
 ```
@@ -168,10 +168,10 @@ Take a look at the following example:
 You called `describe` and was shocked to find out that:
 
 ```
-7翻25符
-得点：76800
-門前清自摸和 1翻
-清一色 6翻
+7 Han 25 Fu
+Pts: 76800
+門前清自摸和 1 Han
+清一色 6 Han
 ```
 !!!!!!!!!!!!!!!!!!!!
 
