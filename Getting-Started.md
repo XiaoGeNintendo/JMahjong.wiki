@@ -179,3 +179,6 @@ Suddenly an unronable hand becomes more powerful than 90% of what you have roned
 
 Please notice that the `describe` function is designed to be called with a ron-able hand. **So it is strictly recommended to call `Shanten.getShanten()`(not `Shanten.getNormalShanten()`!) first**
 
+If you are still uncertain about the code, you can take a look at real usages [here(Kotlin)](https://github.com/HellHoleStudios/HHS-Mahjong-Site/blob/01324d9c1580b2d187acbede1a5cfad29e7ff217/src/main/kotlin/Ticket.kt#L88)
+
+
